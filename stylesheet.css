@@ -269,6 +269,10 @@ name {
   line-height: 1.5em;
 }
 
+.work-experience tr + tr td {
+  padding-top: 6px;
+}
+
 .fade {
   transition: opacity .2s ease-in-out;
   -moz-transition: opacity .2s ease-in-out;
@@ -285,14 +289,55 @@ span.highlight {
     border-radius: 50%;
     margin-right: 5px;
     display: inline-block;
+    background-color: var(--topic-color);
 }
 
-.tg-color { background-color: #ff5733; }
-.gp-color { background-color: hsl(249, 100%, 60%); }
-.dp-color { background-color: hwb(130 20% 0%); }
-.so-color { background-color: hwb(41 20% 0%); }
+.tg-color { --topic-color: #f6a095; --topic-background: #fff0ec; }
+.gp-color { --topic-color: #8bbafa; --topic-background: #edf5ff; }
+.so-color { --topic-color: #f4c46f; --topic-background: #fff6df; }
+.ps-color { --topic-color: #bda4f4; --topic-background: #f5efff; }
+.dp-color { --topic-color: #79d7b0; --topic-background: #eafbf3; }
+.gen-color { --topic-color: #f5a4cd; --topic-background: #fff0f8; }
 .ml-color { background-color: hwb(298 2% 72%); }
-.ps-color { background-color: hwb(300 20% 0%); }
+
+.topic-filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  max-width: 660px;
+  margin: 8px auto 12px;
+}
+
+.topic-filter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background-color: var(--topic-background);
+  color: #263248;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.topic-filter .topic-circle {
+  flex-shrink: 0;
+  margin: 0;
+}
+
+.topic-filter:hover {
+  border-color: var(--topic-color);
+}
+
+@media (max-width: 600px) {
+  .topic-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
 
 
 .hidden {
@@ -301,11 +346,13 @@ span.highlight {
 
 .best-paper-badge {
   display: inline-block;
-  background-color: #28a745; /* Green background */
-  color: #ffffff;           /* White text */
-  padding: 2px 6px;         /* Spacing inside the label */
-  border-radius: 4px;       /* Rounded corners */
-  font-size: 0.9em;         /* Slightly smaller text */
-  font-weight: bold;        /* Make the text stand out */
-  margin-left: 6px;         /* Optional spacing before the label */
+  margin-left: 6px;
+  padding: 1px 8px;
+  border: 1px solid #cce9da;
+  border-radius: 999px;
+  background-color: #eafbf3;
+  color: #28634c;
+  font-size: 0.9em;
+  font-weight: 700;
+  white-space: nowrap;
 }

@@ -44,16 +44,13 @@
     }
 
     .media-box-conference {
-      border: 1px solid #ffffff;
-      padding: 5px;
-      margin-top: 5px;
-      background-color: #dcdddd;
       display: inline-block;
-      /* Change to inline-block for auto width */
-      border-radius: 5px;
-      /* Rounded corners */
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
-      /* Subtle shadow for depth */
+      margin-top: 4px;
+      padding: 1px 8px;
+      border: 1px solid #d5e3f5;
+      border-radius: 999px;
+      background-color: #edf5ff;
+      color: #315581;
     }
   </style>
 </head>
@@ -76,9 +73,11 @@
                   </p>
 
                   <p class="intro_paragraph">
-                    I am currently a Research Engineer at <a href="https://www.bytedance.com/en">ByteDance</a>/<a
-                      href="https://www.tiktok.com/en/">TikTok</a>, working on topics related to the <strong>integration
-                      of AI and Computer Graphics</strong>.
+                    I am currently an ML Engineer at <a href="https://zeromatter.com/">Zeromatter</a>,
+                    working on <strong>Physical AI</strong>. Previously, I was a Research Engineer at <a
+                      href="https://www.bytedance.com/en">ByteDance</a>/<a href="https://www.tiktok.com/en/">TikTok</a>,
+                    where I worked on topics related to the integration
+                    of AI and Computer Graphics.
                   </p>
                   <p class="intro_paragraph">
                     I obtained my Ph.D. (2025) in Computer Science at the <a
@@ -117,10 +116,10 @@
                   </p>
 
                   <p class="intro_paragraph">
-                  <div class="media-box">
+                    <!-- <div class="media-box">
                     <i><span style="color: red;">[New]</span> I'm on the job market in Summer 2025. Feel free to contact
                       me if you know of a position for which I could be a fit. </i>
-                  </div>
+                  </div> -->
                   <p style="text-align:center">
                     <a class="wrap" target="_blank" href="data/misc/cv.pdf"><i class="fa fa-file"></i> CV </a>
                     &nbsp|&nbsp
@@ -168,6 +167,23 @@
               <tbody>
                 <!-- News Items -->
                 <tr>
+                  <td class="news_date1">Oct</td>
+                  <td class="news_date2">2026</td>
+                  <td class="news_details">
+                    Started my full-time position at <a href="https://zeromatter.com/">Zeromatter</a> as a Machine Learning Engineer.
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="news_date1">July</td>
+                  <td class="news_date2">2026</td>
+                  <td class="news_details">
+                    Paper “A Unified Conditional Flow for Motion Generation, Editing, and Intra-Structural Retargeting” accepted at
+                    <strong>SIGGRAPH Asia 2026</strong>.
+                  </td>
+                </tr>
+
+                <tr>
                   <td class="news_date1">Jan</td>
                   <td class="news_date2">2026</td>
                   <td class="news_details">
@@ -176,6 +192,7 @@
                       Forward 2026</a>. 🎉
                   </td>
                 </tr>
+
                 <tr>
                   <td class="news_date1">Aug</td>
                   <td class="news_date2">2025</td>
@@ -360,48 +377,25 @@
             <tbody>
               <tr>
                 <td style="padding:0px 20px;width:100%;vertical-align:middle;">
-                  <div style="display:flex; align-items:center; justify-content: space-evenly;">
-
-                    <!-- 1) 2D Graphics -->
-                    <div style="display:flex; align-items:center; cursor:pointer;
-                           border:1px solid #ccc; border-radius:6px;
-                           padding:4px 8px; margin:0 4px;" onclick="showAllByTopic('tg')">
-                      <div class="topic-circle tg-color"></div>
-                      <h4 style="margin:0 0 0 6px;">2D Graphics</h4>
-                    </div>
-
-                    <!-- 2) Geometry Processing -->
-                    <div style="display:flex; align-items:center; cursor:pointer;
-                           border:1px solid #ccc; border-radius:6px;
-                           padding:4px 8px; margin:0 4px;" onclick="showAllByTopic('gp')">
-                      <div class="topic-circle gp-color"></div>
-                      <h4 style="margin:0 0 0 6px;">Geometric Processing</h4>
-                    </div>
-
-                    <!-- 3) Shape Optimization -->
-                    <div style="display:flex; align-items:center; cursor:pointer;
-                                        border:1px solid #ccc; border-radius:6px;
-                                        padding:4px 8px; margin:0 4px;" onclick="showAllByTopic('so')">
-                      <div class="topic-circle so-color"></div>
-                      <h4 style="margin:0 0 0 6px;">Shape Optimization</h4>
-                    </div>
-
-                    <!-- 4) Physical Simulation -->
-                    <div style="display:flex; align-items:center; cursor:pointer;
-                           border:1px solid #ccc; border-radius:6px;
-                           padding:4px 8px; margin:0 4px;" onclick="showAllByTopic('ps')">
-                      <div class="topic-circle ps-color"></div>
-                      <h4 style="margin:0 0 0 6px;">Physics-Based Simulation</h4>
-                    </div>
-
-                    <!-- 5) Deep Learning -->
-                    <div style="display:flex; align-items:center; cursor:pointer;
-                           border:1px solid #ccc; border-radius:6px;
-                           padding:4px 8px; margin:0 4px;" onclick="showAllByTopic('dp')">
-                      <div class="topic-circle dp-color"></div>
-                      <h4 style="margin:0 0 0 6px;">Deep Learning</h4>
-                    </div>
-
+                  <div class="topic-filters" role="group" aria-label="Filter publications by topic">
+                    <button type="button" class="topic-filter tg-color" onclick="showAllByTopic('tg')">
+                      <span class="topic-circle" aria-hidden="true"></span>2D Graphics
+                    </button>
+                    <button type="button" class="topic-filter gp-color" onclick="showAllByTopic('gp')">
+                      <span class="topic-circle" aria-hidden="true"></span>Geometric Processing
+                    </button>
+                    <button type="button" class="topic-filter so-color" onclick="showAllByTopic('so')">
+                      <span class="topic-circle" aria-hidden="true"></span>Shape Optimization
+                    </button>
+                    <button type="button" class="topic-filter ps-color" onclick="showAllByTopic('ps')">
+                      <span class="topic-circle" aria-hidden="true"></span>Physics-Based Simulation
+                    </button>
+                    <button type="button" class="topic-filter dp-color" onclick="showAllByTopic('dp')">
+                      <span class="topic-circle" aria-hidden="true"></span>Deep Learning
+                    </button>
+                    <button type="button" class="topic-filter gen-color" onclick="showAllByTopic('gen')">
+                      <span class="topic-circle" aria-hidden="true"></span>Generative AI
+                    </button>
                   </div>
                 </td>
               </tr>
@@ -426,6 +420,42 @@
           <table id="publications-table"
             style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
             <tbody>
+              <tr class="paper_entry" data-year="2026" data-topic="gen" data-selected="true" id="unified-conditional-flow">
+                <td class="paper_tb" style="vertical-align: middle;">
+                  <div class="tb_one">
+                    <div class="tb_two">
+                      <img src="data/thumbnails/unified-conditional-flow.png"
+                        alt="Examples of motion generation, editing, and retargeting">
+                    </div>
+                  </div>
+                </td>
+                <td class="paper_details">
+                  <a target="_blank" rel="noopener" href="https://doi.org/10.1145/3842508">
+                    <papertitle>A Unified Conditional Flow for Motion Generation, Editing, and Intra-Structural Retargeting</papertitle>
+                  </a>
+                  <br>
+                  <a class="wrap" target="_blank" rel="noopener" href="https://dddddjent.github.io/personal_website/">Junlin Li</a>,
+                  Xinhao Song,
+                  <strong class="wrap">Siqi Wang</strong>,
+                  Haibin Huang,
+                  <a class="wrap" target="_blank" rel="noopener" href="https://www.yilizhao.net/">Yili Zhao</a>
+                  <br>
+                  <div class="media-box-conference">
+                    <strong><span class="paper_year">[SA 2026]</span></strong>
+                  </div> <span class="paper_year">ACM Transactions on Graphics (SIGGRAPH Asia 2026)</span>
+                  <span class="best-paper-badge">Oral presentation</span>
+                  <br><br>
+                  <a class="wrap" target="_blank" rel="noopener"
+                    href="https://dddddjent.github.io/UnifiedConditionalFlowMotion-Page/"><i class="fa fa-globe"></i>
+                    project page</a> |
+                  <a class="wrap" target="_blank" rel="noopener" href="https://arxiv.org/abs/2604.13427"><i
+                      class="fa fa-file-archive"></i> arXiv</a> |
+                  <a class="wrap" target="_blank" rel="noopener" href="https://github.com/dddddjent/UnifiedConditionalFlowMotion"><i
+                      class="fab fa-github"></i> code</a> |
+                  <div class="wrap topic-circle gen-color"></div>
+                </td>
+              </tr>
+
               <tr class="paper_entry" data-year="2025" data-topic="gp" data-selected="true" id="rgb_nerf">
                 <td class="paper_tb">
                   <div class="tb_one">
@@ -745,11 +775,20 @@
             </tbody>
           </table>
 
-          <table style="width:100%; border:0; border-spacing:0; margin:auto; margin-bottom:25px;">
+          <table class="work-experience" style="width:100%; border:0; border-spacing:0; margin:auto; margin-bottom:25px;">
             <tbody>
+              <!-- Zeromatter -->
+              <tr>
+                <td class="service_name">Oct 2026 - Now</td>
+                <td class="service_details">
+                  <strong>Zeromatter</strong>, Mountain View, CA <br>
+                  ML Engineer<br>
+                </td>
+              </tr>
+
               <!-- ByteDance -->
               <tr>
-                <td class="service_name">Aug 2025 - Now</td>
+                <td class="service_name">Aug 2025 - Oct 2026</td>
                 <td class="service_details">
                   <strong>ByteDance</strong>, San Jose, CA <br>
                   Research Engineer<br>
@@ -760,7 +799,7 @@
               <tr>
                 <td class="service_name">May 2024 - Aug 2024</td>
                 <td class="service_details">
-                  <strong>Roblox Engine (Geometry) Group</strong>, San Mateo, CA <br>
+                  <strong>Roblox</strong>, San Mateo, CA <br>
                   Research Intern<br>
                 </td>
               </tr>
@@ -827,7 +866,7 @@
                   Conference Reviewer
                 </td>
                 <td class="service_details">
-                  SIGGRAPH Asia 2025, 2024
+                  SIGGRAPH 2026; SIGGRAPH Asia 2026, 2025, 2024; Eurographics 2027
                 </td>
               </tr>
               <tr>
